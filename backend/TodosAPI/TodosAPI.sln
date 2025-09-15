@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodosAPI", "TodosAPI\TodosAPI.csproj", "{868F9F8A-7564-4A64-93AC-629C15AC8F9B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TokenGenerate", "TokenGenerate\TokenGenerate.csproj", "{CC422848-03D5-4707-9826-D687897524B0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{868F9F8A-7564-4A64-93AC-629C15AC8F9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{868F9F8A-7564-4A64-93AC-629C15AC8F9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{868F9F8A-7564-4A64-93AC-629C15AC8F9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{868F9F8A-7564-4A64-93AC-629C15AC8F9B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC422848-03D5-4707-9826-D687897524B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC422848-03D5-4707-9826-D687897524B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC422848-03D5-4707-9826-D687897524B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC422848-03D5-4707-9826-D687897524B0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64D6FE53-F048-4184-BAF2-EC7548ABB273}
+	EndGlobalSection
+EndGlobal

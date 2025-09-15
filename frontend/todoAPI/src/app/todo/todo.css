@@ -1,0 +1,268 @@
+/* 🌟 Light Theme Defaults */
+:root {
+  --background-color: #f3f4f6;
+  --text-color: #111827;
+  --card-background: #ffffff;
+  --link-color: #3b82f6;
+  --todo-item-bg: #f0f9ff;
+}
+
+/* 🌙 Dark Theme Overrides */
+body.dark-mode {
+  --background-color: #121212;
+  --text-color: #e0e0e0;
+  --card-background: #1e1e1e;
+  --link-color: #8ab4f8;
+  --todo-item-bg: #2a2a2a;
+}
+
+/* Global Styles */
+body {
+  font-family: "Poppins", "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  padding: 0.8rem 2rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+body.dark-mode .navbar {
+  background-color: var(--card-background);
+  color: var(--text-color);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+} 
+
+.nav-links a {
+  color: var(--link-color);
+  text-decoration: none;
+  margin-left: 2rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: #facc15;
+}
+
+/* Main Container */
+main {
+  max-width: 800px;
+  margin: 3rem auto;
+  background: var(--card-background);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+main h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+/* Inputs & Buttons */
+main input[type="text"],
+main input[ngModel],
+main input[placeholder],
+main form input {
+  width: 70%;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+main input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 8px rgba(99, 102, 241, 0.3);
+}
+
+main button {
+  padding: 0.75rem 1.5rem;
+  margin-left: 0.5rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+main button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+/* Add spacing for Search Box */
+main form {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+main form label {
+  font-weight: 500;
+  color: #1e3a8a;
+}
+
+/* Todo List */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+}
+
+.todo-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--todo-item-bg);
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+  border-radius: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.todo-list li p {
+  margin: 0;
+  flex: 1;
+  padding-left: 0.5rem;
+  color: #1e40af;
+  font-weight: 500;
+}
+
+.todo-list li p.completed {
+  text-decoration: line-through;
+  color: #de0c0c;
+}
+
+.todo-list li input[type="text"] {
+  flex: 1;
+  padding: 0.5rem 0.8rem;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+}
+
+.todo-list li input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.todo-list li button {
+  margin-left: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Update Button */
+.todo-list li button:nth-child(3) {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  color: white;
+}
+
+.todo-list li button:nth-child(3):hover {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  transform: translateY(-2px);
+}
+
+/* Delete Button */
+.todo-list li button:nth-child(4) {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+}
+
+.todo-list li button:nth-child(4):hover {
+  background: linear-gradient(135deg, #b91c1c, #991b1b);
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  input[type="text"] {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .todo-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .todo-list li button {
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+}
+
+/* 🌗 Theme Toggle Button */
+.theme-toggle button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+}
+
+.theme-toggle button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+  background: linear-gradient(135deg, #4f46e5, #2563eb);
+}
+
+/* 🌙 Dark Mode Button */
+body.dark-mode .theme-toggle button {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #fff;
+}
+
+body.dark-mode .theme-toggle button:hover {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}

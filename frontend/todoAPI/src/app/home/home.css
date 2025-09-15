@@ -1,0 +1,192 @@
+/* 🌟 Global Styles */
+body {
+  font-family: "Poppins", "Segoe UI", Roboto, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Smooth transition for all */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 🎨 Light Theme Variables */
+:root {
+  --background-color: #f3f4f6;
+  --text-color: #1e293b;
+  --muted-text: #475569;
+  --card-background: #ffffff;
+  --border-color: #e5e7eb;
+  --link-color: #3b82f6;
+  --link-hover: #facc15;
+}
+
+/* 🌙 Dark Theme Variables */
+body.dark-mode {
+  --background-color: #0d0d0d;
+  --text-color: #e5e7eb;
+  --muted-text: #9ca3af;
+  --card-background: #1a1a1a;
+  --border-color: #2d2d2d;
+  --link-color: #60a5fa;
+  --link-hover: #facc15;
+  --accent-gradient: linear-gradient(135deg, #6366f1, #3b82f6);
+  --glow: 0 0 12px rgba(99, 102, 241, 0.6);
+}
+
+/* 🌎 Apply Theme */
+body {
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  padding: 0.8rem 2rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+body.dark-mode .navbar {
+  background: rgba(26, 26, 26, 0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.8);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.nav-logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+body.dark-mode .nav-logo {
+  color: var(--link-color);
+}
+
+/* Links */
+.nav-links a {
+  color: #f1f5f9;
+  text-decoration: none;
+  margin-left: 2rem;
+  font-weight: 500;
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+  color: var(--link-hover);
+}
+
+body.dark-mode .nav-links a {
+  color: var(--link-color);
+}
+
+/* Hero Section */
+.hero {
+  max-width: 900px;
+  margin: 3rem auto;
+  background: var(--card-background);
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+body.dark-mode .hero {
+  box-shadow: 0 0 20px rgba(59,130,246,0.15);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: var(--text-color);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: var(--muted-text);
+  margin-bottom: 2rem;
+}
+
+.hero button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+body.dark-mode .hero button {
+  background: var(--accent-gradient);
+  box-shadow: var(--glow);
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  flex: 1 1 30%;
+  background: var(--card-background);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.feature-card h2 {
+  color: var(--link-color);
+}
+
+.feature-card p {
+  color: var(--muted-text);
+}
+
+body.dark-mode .feature-card {
+  background: linear-gradient(145deg, #181818, #202020);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.7);
+}
+
+body.dark-mode .feature-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 0 20px rgba(59,130,246,0.4);
+}
+
+/* Footer */
+.footer {
+  background: var(--card-background);
+  border-top: 1px solid var(--border-color);
+  padding: 2rem;
+  margin-top: 3rem;
+  text-align: center;
+  color: var(--muted-text);
+}
+
+/* Theme Toggle Button */
+.theme-toggle button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+}
+
+body.dark-mode .theme-toggle button {
+  background: var(--accent-gradient);
+  color: #fff;
+  box-shadow: var(--glow);
+}

@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Elite Internship\\Backend\\TodosAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{868F9F8A-7564-4A64-93AC-629C15AC8F9B}|TodosAPI\\TodosAPI.csproj|e:\\elite internship\\backend\\todosapi\\todosapi\\controllers\\todosapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868F9F8A-7564-4A64-93AC-629C15AC8F9B}|TodosAPI\\TodosAPI.csproj|solutionrelative:todosapi\\controllers\\todosapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868F9F8A-7564-4A64-93AC-629C15AC8F9B}|TodosAPI\\TodosAPI.csproj|e:\\elite internship\\backend\\todosapi\\todosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868F9F8A-7564-4A64-93AC-629C15AC8F9B}|TodosAPI\\TodosAPI.csproj|solutionrelative:todosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodosAPIController.cs",
+              "DocumentMoniker": "E:\\Elite Internship\\Backend\\TodosAPI\\TodosAPI\\Controllers\\TodosAPIController.cs",
+              "RelativeDocumentMoniker": "TodosAPI\\Controllers\\TodosAPIController.cs",
+              "ToolTip": "E:\\Elite Internship\\Backend\\TodosAPI\\TodosAPI\\Controllers\\TodosAPIController.cs",
+              "RelativeToolTip": "TodosAPI\\Controllers\\TodosAPIController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowFUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T12:13:38.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Elite Internship\\Backend\\TodosAPI\\TodosAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TodosAPI\\Program.cs",
+              "ToolTip": "E:\\Elite Internship\\Backend\\TodosAPI\\TodosAPI\\Program.cs",
+              "RelativeToolTip": "TodosAPI\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T10:57:28.496Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

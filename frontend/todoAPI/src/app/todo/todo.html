@@ -1,0 +1,45 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <a class="nav-logo" routerLink="">MyTodoApp</a>
+    <div class="nav-links">
+      <a routerLink="" routerLinkActive="active">Home</a>
+      <a routerLink="todo" routerLinkActive="active">Todo</a>
+    </div>
+    <div class="theme-toggle">
+      <button (click)="toggleTheme()">{{ isDarkMode ? 'Dark' : 'Light' }}</button>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <h1>Todo App</h1>
+
+  <input [(ngModel)]="newTask" (keyup.enter)="addTask()" placeholder="Enter new task" />
+  <button (click)="addTask()">Add</button>
+
+  <form action="">
+
+    <label for="">Search Todo :</label>
+    <input name="searchText" [(ngModel)]="searchText" placeholder="Search Todo..." />
+
+  </form>
+
+  <p *ngIf="todoLoading">
+      Loading...
+    </p>
+  <ul *ngIf="!todoLoading" class="todo-list">
+    
+    <li *ngFor="let todo of todolist | searchTodo : searchText" [ngClass]="{completed : todo.completed}">
+      <input type="checkbox" [checked]="todo.completed" (change)="toggleComplete(todo)">
+
+      <p *ngIf="!editingTaskId[todo.id]" [class.completed]="todo.completed">{{ todo.todos | uppercase}}</p>
+
+      <input *ngIf="editingTaskId[todo.id]" [(ngModel)]="todo.todos" (blur)="onSaveTodo(todo)"
+        (keyup.enter)="onSaveTodo(todo)" autofocus />
+      <button (click)="onUpdateTodo(todo)">Update</button>
+      <button (click)="deleteTask(todo.id)">Delete</button>
+
+    </li>
+  </ul>
+</main>
+

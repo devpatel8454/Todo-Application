@@ -1,0 +1,11 @@
+E:\Elite Internship\Backend\TodosAPI\publish\TokenGenerate.exe
+E:\Elite Internship\Backend\TodosAPI\publish\appsettings.Development.json
+E:\Elite Internship\Backend\TodosAPI\publish\appsettings.json
+E:\Elite Internship\Backend\TodosAPI\publish\TokenGenerate.dll
+E:\Elite Internship\Backend\TodosAPI\publish\TokenGenerate.deps.json
+E:\Elite Internship\Backend\TodosAPI\publish\TokenGenerate.runtimeconfig.json
+E:\Elite Internship\Backend\TodosAPI\publish\TokenGenerate.pdb
+E:\Elite Internship\Backend\TodosAPI\publish\Microsoft.OpenApi.dll
+E:\Elite Internship\Backend\TodosAPI\publish\Swashbuckle.AspNetCore.Swagger.dll
+E:\Elite Internship\Backend\TodosAPI\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Elite Internship\Backend\TodosAPI\publish\Swashbuckle.AspNetCore.SwaggerUI.dll

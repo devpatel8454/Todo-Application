@@ -1,0 +1,6 @@
+@TokenGenerate_HostAddress = http://localhost:5032
+
+GET {{TokenGenerate_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
